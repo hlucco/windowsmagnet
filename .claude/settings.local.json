@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dotnet new:*)",
+      "Bash(del \"F:\\\\dev\\\\windowsmagnet\\\\Form1.cs\" \"F:\\\\dev\\\\windowsmagnet\\\\Form1.Designer.cs\")",
+      "Bash(dotnet build:*)",
+      "Bash(taskkill:*)",
+      "Bash(dotnet publish:*)",
+      "Bash(reg add \"HKCU\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run\" /v WindowsMagnet /t REG_SZ /d \"F:\\\\dev\\\\windowsmagnet\\\\bin\\\\Release\\\\net8.0-windows\\\\win-x64\\\\publish\\\\WindowsMagnet.exe\" /f)",
+      "Bash(powershell -Command \"New-ItemProperty -Path ''HKCU:\\\\Software\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\Run'' -Name ''WindowsMagnet'' -Value ''F:\\\\dev\\\\windowsmagnet\\\\bin\\\\Release\\\\net8.0-windows\\\\win-x64\\\\publish\\\\WindowsMagnet.exe'' -PropertyType String -Force\")",
+      "WebFetch(domain:eremurus.ai)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}
